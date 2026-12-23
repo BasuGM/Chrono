@@ -1,0 +1,66 @@
+:root {
+  /* Tesla-inspired monochrome-plus-one palette */
+  --color-blue: #3E6AE1;
+  --color-blue-hover: #3457B1;
+  --color-white: #FFFFFF;
+  --color-light-ash: #F4F4F4;
+  --color-carbon: #171A20;
+  --color-graphite: #393C41;
+  --color-pewter: #5C5E62;
+  --color-silver-fog: #8E8E8E;
+  --color-cloud-gray: #EEEEEE;
+  --color-pale-silver: #D0D1D2;
+
+  /* Surface overlays (no shadows, opacity-based layering) */
+  --color-frost: rgba(255, 255, 255, 0.78);
+  --color-hero-scrim: rgba(23, 26, 32, 0.38);
+  --color-hero-pill: rgba(255, 255, 255, 0.14);
+  --color-hero-pill-hover: rgba(255, 255, 255, 0.24);
+  --color-modal-overlay: rgba(128, 128, 128, 0.65);
+
+  /* Typography — Universal Sans Display / Text with crisp geometric fallbacks */
+  --font-display: "Universal Sans Display", "Inter", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --font-text: "Universal Sans Text", "Inter", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Weights: strictly 400 and 500 only */
+  --weight-regular: 400;
+  --weight-medium: 500;
+
+  /* Type scale */
+  --text-hero: 40px;
+  --lh-hero: 48px;
+  --text-section: 32px;
+  --lh-section: 40px;
+  --text-promo: 22px;
+  --lh-promo: 28px;
+  --text-product: 17px;
+  --lh-product: 22px;
+  --text-ui: 14px;
+  --lh-ui: 20px;
+  --text-caption: 12px;
+  --lh-caption: 18px;
+
+  /* Radii */
+  --radius-flat: 0px;
+  --radius-control: 4px;
+  --radius-card: 12px;
+  --radius-dot: 50%;
+
+  /* Motion — universal 0.33s timing */
+  --ease-tesla: cubic-bezier(0.5, 0, 0, 0.75);
+  --transition-ui: border-color 0.33s var(--ease-tesla), background-color 0.33s var(--ease-tesla), color 0.33s var(--ease-tesla), box-shadow 0.25s var(--ease-tesla), opacity 0.33s var(--ease-tesla);
+
+  /* Spacing & Layout (8px base unit) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+  --max-width: 1383px;
+  --nav-height: 56px;
+  --dock-height: 64px;
+}
